@@ -8,7 +8,7 @@ This class picks up messages that are returned from IB after a request.
 
 What has been done so far:
 
->In order to avoid having any of the Program Logic in the EWrapperImpl Class, The EWrapperImpl Class does not do anything >with the messages it receives. Instead it invokes an event. Classes can listen for the events they're Interested in and >they will have to check whether the reqid is one that is relevant to them
+>In order to avoid having any of the Program Logic in the EWrapperImpl Class, The EWrapperImpl Class does not do anything with the messages it receives. Instead it invokes an event. Classes can listen for the events they're interested in and they will have to check whether the reqid is one that is relevant to them.
 
 >A number of useful methods/features have been added to the EWrapperImpl class, such as automatically  requesting the next order ID if a message is received that duplicate order IDs were used, and having a method that simplifies starting the connection to IB.
 
@@ -16,7 +16,7 @@ Next Steps:
 
 >Simplifying the requesting system so that an id is not needed for a request. Instead A token is returned after a request is made, and objects listening to events can check the token sent in the event against their own to see if the message is relevant to them.
 
->Adding in more useful utilities to make the class easier in general.
+>Adding in more features to make the API easier to use in general.
 
 >Anything else I or anyone else can think of.
 
