@@ -1,6 +1,6 @@
 Welcome to the Clean-IbApi-EWrapper_Implementation wiki!
 
-The short, Medium, and Long Term Aim Of this Project is to make the IB API far simpler and more intuitive to use.
+The Short, Medium, and Long Term Aim Of this Project is to make the IB API far simpler and more intuitive to use.
 
 In the Short term that's done by keeping the existing API but providing an extremely clean implementation of the Ewrapper class.
 
